@@ -1,0 +1,47 @@
+# GitHub Pages Jekyll Configuration for Hackathon Portal
+
+title: TanureLabOrg Hackathon Portal
+description: Central participant portal and resource hub
+author: Your Organization
+baseurl: /hackathon-docs
+url: "https://TanureLabOrg.github.io"
+
+# Theme
+theme: jekyll-theme-cayman
+remote_theme: pages-themes/cayman@v0.2.0
+
+# Markdown processor
+markdown: kramdown
+highlighter: rouge
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+# Collections settings
+collections:
+  docs:
+    output: true
+    permalink: /:collection/:path/
+
+# Navigation menu items (customize as needed)
+nav_items:
+  - title: "Quick Start"
+    url: "/hackathon-docs/quick-start"
+  - title: "For Participants"
+    url: "/hackathon-docs/attendee-onboarding"
+  - title: "For Facilitators"
+    url: "/hackathon-docs/facilitator-setup"
+  - title: "Architecture"
+    url: "/hackathon-docs/architecture-guidelines"
+  - title: "FAQ"
+    url: "/hackathon-docs/faq"
+
